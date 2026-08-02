@@ -1,0 +1,1001 @@
+Date,Client_Name,Industry,Product_Line,Quantity,Unit_Price,Total_Revenue
+2025-01-01,FinServe,Logistics,Cloud Infrastructure,36,500,18000
+2025-01-01,TechCorp,Technology,Data Analytics,42,500,21000
+2025-01-01,EcoEnergy,Technology,Trading Algorithm,16,12000,192000
+2025-01-01,FinServe,Logistics,IoT Sensors,12,3000,36000
+2025-01-01,Natter Group,Finance,Cybersecurity,9,3000,27000
+2025-01-01,EcoEnergy,Technology,IoT Sensors,49,5000,245000
+2025-01-02,FinServe,Finance,Cloud Infrastructure,21,12000,252000
+2025-01-02,FinServe,Energy,Cloud Infrastructure,47,12000,564000
+2025-01-02,GlobalLogistics,Finance,Cybersecurity,17,500,8500
+2025-01-03,Natter Group,Logistics,Cybersecurity,31,12000,372000
+2025-01-04,GlobalLogistics,Energy,Cloud Infrastructure,40,500,20000
+2025-01-04,Natter Group,Energy,Trading Algorithm,29,500,14500
+2025-01-04,GlobalLogistics,Logistics,Cloud Infrastructure,41,12000,492000
+2025-01-04,TechCorp,Logistics,IoT Sensors,17,500,8500
+2025-01-05,FinServe,Technology,Cloud Infrastructure,33,5000,165000
+2025-01-05,GlobalLogistics,Energy,IoT Sensors,36,3000,108000
+2025-01-05,TechCorp,Energy,Data Analytics,31,1500,46500
+2025-01-05,Natter Group,Energy,Trading Algorithm,39,500,19500
+2025-01-05,EcoEnergy,Manufacturing,Cybersecurity,45,3000,135000
+2025-01-06,Natter Group,Energy,Cybersecurity,43,3000,129000
+2025-01-06,Natter Group,Technology,Trading Algorithm,23,12000,276000
+2025-01-06,GlobalLogistics,Technology,Cloud Infrastructure,41,3000,123000
+2025-01-06,FinServe,Manufacturing,Cloud Infrastructure,6,3000,18000
+2025-01-07,EcoEnergy,Logistics,Data Analytics,44,5000,220000
+2025-01-07,FinServe,Finance,Cloud Infrastructure,22,3000,66000
+2025-01-08,TechCorp,Manufacturing,IoT Sensors,12,5000,60000
+2025-01-08,GlobalLogistics,Manufacturing,Trading Algorithm,20,12000,240000
+2025-01-08,TechCorp,Energy,Trading Algorithm,39,12000,468000
+2025-01-09,GlobalLogistics,Logistics,IoT Sensors,34,500,17000
+2025-01-09,TechCorp,Manufacturing,Data Analytics,43,1500,64500
+2025-01-09,Natter Group,Technology,Trading Algorithm,15,1500,22500
+2025-01-10,TechCorp,Technology,IoT Sensors,32,1500,48000
+2025-01-10,Natter Group,Logistics,Cloud Infrastructure,6,5000,30000
+2025-01-12,EcoEnergy,Energy,Cloud Infrastructure,15,500,7500
+2025-01-12,GlobalLogistics,Energy,Cybersecurity,46,5000,230000
+2025-01-12,GlobalLogistics,Manufacturing,Cybersecurity,27,5000,135000
+2025-01-13,Natter Group,Logistics,Data Analytics,27,3000,81000
+2025-01-13,EcoEnergy,Technology,Cloud Infrastructure,43,1500,64500
+2025-01-13,GlobalLogistics,Manufacturing,Trading Algorithm,22,5000,110000
+2025-01-13,EcoEnergy,Logistics,IoT Sensors,43,12000,516000
+2025-01-14,TechCorp,Manufacturing,Cloud Infrastructure,19,3000,57000
+2025-01-14,GlobalLogistics,Technology,Trading Algorithm,49,1500,73500
+2025-01-14,Natter Group,Logistics,Data Analytics,30,5000,150000
+2025-01-14,EcoEnergy,Technology,Data Analytics,15,3000,45000
+2025-01-15,EcoEnergy,Finance,Cloud Infrastructure,18,5000,90000
+2025-01-15,FinServe,Technology,Data Analytics,33,500,16500
+2025-01-15,TechCorp,Logistics,Cloud Infrastructure,35,5000,175000
+2025-01-16,TechCorp,Technology,IoT Sensors,7,12000,84000
+2025-01-17,GlobalLogistics,Technology,Cloud Infrastructure,14,1500,21000
+2025-01-18,TechCorp,Manufacturing,Data Analytics,36,1500,54000
+2025-01-19,Natter Group,Logistics,Data Analytics,34,12000,408000
+2025-01-19,FinServe,Manufacturing,Trading Algorithm,44,500,22000
+2025-01-20,FinServe,Technology,Trading Algorithm,31,12000,372000
+2025-01-20,GlobalLogistics,Technology,Cybersecurity,46,500,23000
+2025-01-20,Natter Group,Technology,Cybersecurity,4,3000,12000
+2025-01-21,TechCorp,Energy,Trading Algorithm,45,500,22500
+2025-01-21,TechCorp,Manufacturing,Data Analytics,47,5000,235000
+2025-01-22,FinServe,Technology,Cybersecurity,13,3000,39000
+2025-01-22,FinServe,Energy,Cybersecurity,49,12000,588000
+2025-01-22,GlobalLogistics,Energy,Cloud Infrastructure,4,5000,20000
+2025-01-23,FinServe,Finance,Cloud Infrastructure,42,3000,126000
+2025-01-23,EcoEnergy,Logistics,Cloud Infrastructure,37,500,18500
+2025-01-25,GlobalLogistics,Logistics,IoT Sensors,32,1500,48000
+2025-01-25,GlobalLogistics,Energy,Cloud Infrastructure,1,12000,12000
+2025-01-25,GlobalLogistics,Finance,Trading Algorithm,8,500,4000
+2025-01-26,Natter Group,Logistics,Cybersecurity,1,500,500
+2025-01-26,GlobalLogistics,Logistics,IoT Sensors,18,3000,54000
+2025-01-26,GlobalLogistics,Finance,Data Analytics,32,1500,48000
+2025-01-27,FinServe,Manufacturing,Cloud Infrastructure,26,5000,130000
+2025-01-28,GlobalLogistics,Finance,IoT Sensors,38,12000,456000
+2025-01-28,FinServe,Energy,Cloud Infrastructure,38,1500,57000
+2025-01-28,EcoEnergy,Logistics,Data Analytics,16,5000,80000
+2025-01-28,GlobalLogistics,Finance,Cybersecurity,37,1500,55500
+2025-01-28,Natter Group,Finance,Cybersecurity,21,5000,105000
+2025-01-29,TechCorp,Logistics,Trading Algorithm,13,3000,39000
+2025-01-29,EcoEnergy,Logistics,Cybersecurity,43,3000,129000
+2025-01-30,GlobalLogistics,Technology,Trading Algorithm,4,5000,20000
+2025-01-31,Natter Group,Manufacturing,Data Analytics,37,12000,444000
+2025-02-02,Natter Group,Energy,IoT Sensors,3,500,1500
+2025-02-02,FinServe,Technology,Cloud Infrastructure,48,5000,240000
+2025-02-02,GlobalLogistics,Manufacturing,IoT Sensors,39,12000,468000
+2025-02-03,FinServe,Logistics,IoT Sensors,45,1500,67500
+2025-02-03,FinServe,Logistics,IoT Sensors,24,1500,36000
+2025-02-03,Natter Group,Technology,Data Analytics,15,5000,75000
+2025-02-03,Natter Group,Energy,Cybersecurity,33,1500,49500
+2025-02-04,EcoEnergy,Energy,Trading Algorithm,17,12000,204000
+2025-02-04,FinServe,Manufacturing,Trading Algorithm,13,500,6500
+2025-02-04,TechCorp,Technology,IoT Sensors,32,3000,96000
+2025-02-04,TechCorp,Energy,Trading Algorithm,44,5000,220000
+2025-02-04,FinServe,Technology,Cloud Infrastructure,10,5000,50000
+2025-02-05,EcoEnergy,Technology,IoT Sensors,26,3000,78000
+2025-02-05,Natter Group,Manufacturing,Cybersecurity,9,5000,45000
+2025-02-05,Natter Group,Finance,Cybersecurity,4,5000,20000
+2025-02-05,GlobalLogistics,Technology,IoT Sensors,16,1500,24000
+2025-02-06,Natter Group,Energy,Data Analytics,3,3000,9000
+2025-02-06,EcoEnergy,Finance,Cloud Infrastructure,4,3000,12000
+2025-02-06,FinServe,Manufacturing,Trading Algorithm,24,500,12000
+2025-02-07,EcoEnergy,Energy,Data Analytics,25,5000,125000
+2025-02-07,FinServe,Manufacturing,Data Analytics,31,1500,46500
+2025-02-08,Natter Group,Finance,Cloud Infrastructure,43,1500,64500
+2025-02-08,TechCorp,Manufacturing,Cloud Infrastructure,32,5000,160000
+2025-02-08,EcoEnergy,Energy,Cybersecurity,20,5000,100000
+2025-02-08,GlobalLogistics,Technology,IoT Sensors,11,12000,132000
+2025-02-08,EcoEnergy,Finance,Cloud Infrastructure,40,1500,60000
+2025-02-08,FinServe,Manufacturing,Data Analytics,32,1500,48000
+2025-02-08,TechCorp,Manufacturing,Cloud Infrastructure,23,5000,115000
+2025-02-09,Natter Group,Logistics,IoT Sensors,4,3000,12000
+2025-02-10,EcoEnergy,Technology,Cloud Infrastructure,32,5000,160000
+2025-02-10,TechCorp,Energy,IoT Sensors,18,3000,54000
+2025-02-10,EcoEnergy,Energy,Data Analytics,40,12000,480000
+2025-02-11,TechCorp,Manufacturing,Trading Algorithm,2,1500,3000
+2025-02-11,TechCorp,Finance,Cybersecurity,44,3000,132000
+2025-02-11,TechCorp,Manufacturing,Trading Algorithm,40,5000,200000
+2025-02-12,FinServe,Technology,Trading Algorithm,8,1500,12000
+2025-02-12,TechCorp,Finance,Cybersecurity,10,3000,30000
+2025-02-13,GlobalLogistics,Logistics,Cybersecurity,48,5000,240000
+2025-02-13,GlobalLogistics,Manufacturing,Cybersecurity,27,1500,40500
+2025-02-13,Natter Group,Energy,Cloud Infrastructure,3,12000,36000
+2025-02-13,FinServe,Energy,Trading Algorithm,47,12000,564000
+2025-02-14,GlobalLogistics,Energy,Trading Algorithm,14,500,7000
+2025-02-15,FinServe,Finance,Trading Algorithm,30,500,15000
+2025-02-15,Natter Group,Logistics,IoT Sensors,17,500,8500
+2025-02-15,GlobalLogistics,Energy,Trading Algorithm,2,12000,24000
+2025-02-16,Natter Group,Logistics,Cloud Infrastructure,8,5000,40000
+2025-02-16,Natter Group,Manufacturing,Data Analytics,32,1500,48000
+2025-02-16,EcoEnergy,Finance,Data Analytics,42,5000,210000
+2025-02-16,GlobalLogistics,Finance,Data Analytics,27,1500,40500
+2025-02-16,Natter Group,Manufacturing,Cybersecurity,20,5000,100000
+2025-02-17,FinServe,Finance,Data Analytics,30,5000,150000
+2025-02-17,FinServe,Technology,Cybersecurity,25,12000,300000
+2025-02-17,Natter Group,Finance,Data Analytics,10,500,5000
+2025-02-18,EcoEnergy,Technology,IoT Sensors,7,5000,35000
+2025-02-18,GlobalLogistics,Technology,Cloud Infrastructure,25,3000,75000
+2025-02-19,GlobalLogistics,Manufacturing,Cybersecurity,48,500,24000
+2025-02-20,Natter Group,Energy,Cybersecurity,39,3000,117000
+2025-02-20,GlobalLogistics,Energy,IoT Sensors,25,12000,300000
+2025-02-20,EcoEnergy,Energy,Cybersecurity,4,5000,20000
+2025-02-20,Natter Group,Manufacturing,IoT Sensors,29,12000,348000
+2025-02-20,EcoEnergy,Energy,Data Analytics,36,12000,432000
+2025-02-20,Natter Group,Logistics,Trading Algorithm,40,1500,60000
+2025-02-21,TechCorp,Manufacturing,IoT Sensors,36,1500,54000
+2025-02-21,Natter Group,Manufacturing,IoT Sensors,37,5000,185000
+2025-02-21,EcoEnergy,Finance,Trading Algorithm,20,12000,240000
+2025-02-22,TechCorp,Technology,IoT Sensors,34,3000,102000
+2025-02-22,GlobalLogistics,Logistics,IoT Sensors,3,5000,15000
+2025-02-22,Natter Group,Finance,Cybersecurity,42,5000,210000
+2025-02-22,FinServe,Manufacturing,Trading Algorithm,11,3000,33000
+2025-02-22,FinServe,Manufacturing,Data Analytics,16,500,8000
+2025-02-22,EcoEnergy,Finance,IoT Sensors,40,1500,60000
+2025-02-22,Natter Group,Logistics,Cybersecurity,9,1500,13500
+2025-02-23,FinServe,Logistics,Cloud Infrastructure,16,3000,48000
+2025-02-23,GlobalLogistics,Technology,Cybersecurity,45,3000,135000
+2025-02-23,TechCorp,Manufacturing,Trading Algorithm,13,5000,65000
+2025-02-23,FinServe,Energy,Cloud Infrastructure,30,5000,150000
+2025-02-23,Natter Group,Manufacturing,Cybersecurity,49,3000,147000
+2025-02-23,TechCorp,Logistics,Trading Algorithm,10,3000,30000
+2025-02-23,EcoEnergy,Energy,Data Analytics,40,3000,120000
+2025-02-24,GlobalLogistics,Finance,Data Analytics,30,500,15000
+2025-02-25,GlobalLogistics,Energy,Cloud Infrastructure,43,3000,129000
+2025-02-25,GlobalLogistics,Manufacturing,Cybersecurity,39,1500,58500
+2025-02-26,EcoEnergy,Finance,Trading Algorithm,18,12000,216000
+2025-02-27,TechCorp,Manufacturing,Trading Algorithm,26,5000,130000
+2025-02-27,Natter Group,Technology,Cybersecurity,45,12000,540000
+2025-02-27,EcoEnergy,Energy,Cloud Infrastructure,7,5000,35000
+2025-02-27,EcoEnergy,Logistics,Cloud Infrastructure,48,5000,240000
+2025-02-27,GlobalLogistics,Technology,Cybersecurity,18,5000,90000
+2025-02-27,GlobalLogistics,Manufacturing,Cloud Infrastructure,15,1500,22500
+2025-02-28,GlobalLogistics,Manufacturing,Cloud Infrastructure,10,1500,15000
+2025-03-01,TechCorp,Logistics,Trading Algorithm,21,3000,63000
+2025-03-01,EcoEnergy,Energy,IoT Sensors,39,12000,468000
+2025-03-02,FinServe,Finance,Data Analytics,16,1500,24000
+2025-03-02,FinServe,Technology,Data Analytics,39,12000,468000
+2025-03-03,Natter Group,Technology,Trading Algorithm,38,3000,114000
+2025-03-03,GlobalLogistics,Logistics,Cloud Infrastructure,19,500,9500
+2025-03-03,EcoEnergy,Logistics,IoT Sensors,35,500,17500
+2025-03-03,FinServe,Energy,Cybersecurity,38,12000,456000
+2025-03-04,TechCorp,Finance,Cloud Infrastructure,33,500,16500
+2025-03-04,TechCorp,Finance,Cybersecurity,35,5000,175000
+2025-03-04,FinServe,Manufacturing,IoT Sensors,32,1500,48000
+2025-03-04,Natter Group,Manufacturing,Cybersecurity,38,5000,190000
+2025-03-06,TechCorp,Logistics,Cybersecurity,31,3000,93000
+2025-03-06,EcoEnergy,Energy,Data Analytics,5,12000,60000
+2025-03-06,Natter Group,Logistics,Data Analytics,24,5000,120000
+2025-03-07,GlobalLogistics,Manufacturing,IoT Sensors,1,3000,3000
+2025-03-07,Natter Group,Energy,Cybersecurity,16,1500,24000
+2025-03-08,TechCorp,Manufacturing,Trading Algorithm,40,1500,60000
+2025-03-09,TechCorp,Energy,Cloud Infrastructure,13,500,6500
+2025-03-09,FinServe,Energy,Trading Algorithm,43,3000,129000
+2025-03-10,Natter Group,Energy,Cybersecurity,4,12000,48000
+2025-03-10,TechCorp,Manufacturing,Cybersecurity,14,5000,70000
+2025-03-10,Natter Group,Logistics,Trading Algorithm,21,5000,105000
+2025-03-10,EcoEnergy,Energy,IoT Sensors,3,500,1500
+2025-03-11,TechCorp,Manufacturing,IoT Sensors,2,500,1000
+2025-03-11,Natter Group,Energy,IoT Sensors,21,12000,252000
+2025-03-13,TechCorp,Finance,Data Analytics,17,12000,204000
+2025-03-13,TechCorp,Finance,IoT Sensors,20,500,10000
+2025-03-14,TechCorp,Energy,Data Analytics,23,12000,276000
+2025-03-15,Natter Group,Logistics,Trading Algorithm,40,5000,200000
+2025-03-16,FinServe,Technology,Cloud Infrastructure,29,3000,87000
+2025-03-16,EcoEnergy,Manufacturing,Data Analytics,39,3000,117000
+2025-03-16,TechCorp,Manufacturing,Cloud Infrastructure,14,12000,168000
+2025-03-16,TechCorp,Finance,Cybersecurity,32,1500,48000
+2025-03-17,GlobalLogistics,Technology,IoT Sensors,1,500,500
+2025-03-17,TechCorp,Technology,IoT Sensors,36,1500,54000
+2025-03-17,GlobalLogistics,Energy,Cybersecurity,21,5000,105000
+2025-03-19,EcoEnergy,Logistics,Cloud Infrastructure,8,3000,24000
+2025-03-19,TechCorp,Technology,Cloud Infrastructure,18,5000,90000
+2025-03-19,FinServe,Logistics,Trading Algorithm,48,5000,240000
+2025-03-21,Natter Group,Technology,IoT Sensors,42,1500,63000
+2025-03-22,GlobalLogistics,Energy,Trading Algorithm,6,1500,9000
+2025-03-22,GlobalLogistics,Logistics,Data Analytics,16,500,8000
+2025-03-22,GlobalLogistics,Finance,Cloud Infrastructure,13,3000,39000
+2025-03-22,Natter Group,Technology,Trading Algorithm,16,1500,24000
+2025-03-23,Natter Group,Finance,Cybersecurity,28,1500,42000
+2025-03-24,GlobalLogistics,Finance,Trading Algorithm,21,1500,31500
+2025-03-24,TechCorp,Manufacturing,Cloud Infrastructure,13,12000,156000
+2025-03-25,TechCorp,Manufacturing,Cloud Infrastructure,23,5000,115000
+2025-03-26,TechCorp,Logistics,IoT Sensors,48,500,24000
+2025-03-27,EcoEnergy,Finance,IoT Sensors,10,12000,120000
+2025-03-27,TechCorp,Manufacturing,Cloud Infrastructure,28,12000,336000
+2025-03-27,GlobalLogistics,Finance,IoT Sensors,33,12000,396000
+2025-03-29,FinServe,Technology,IoT Sensors,3,3000,9000
+2025-03-30,Natter Group,Technology,Cloud Infrastructure,1,5000,5000
+2025-03-30,TechCorp,Manufacturing,Trading Algorithm,9,12000,108000
+2025-03-31,EcoEnergy,Finance,Cybersecurity,32,5000,160000
+2025-03-31,GlobalLogistics,Technology,Data Analytics,11,12000,132000
+2025-03-31,Natter Group,Technology,Trading Algorithm,47,500,23500
+2025-03-31,GlobalLogistics,Manufacturing,Cybersecurity,30,500,15000
+2025-04-01,FinServe,Finance,Trading Algorithm,26,1500,39000
+2025-04-02,Natter Group,Technology,Cloud Infrastructure,42,5000,210000
+2025-04-02,Natter Group,Energy,Trading Algorithm,36,5000,180000
+2025-04-02,TechCorp,Manufacturing,IoT Sensors,11,5000,55000
+2025-04-02,Natter Group,Manufacturing,Cloud Infrastructure,46,5000,230000
+2025-04-03,GlobalLogistics,Finance,Trading Algorithm,11,3000,33000
+2025-04-03,TechCorp,Energy,IoT Sensors,21,500,10500
+2025-04-04,Natter Group,Energy,Cybersecurity,19,3000,57000
+2025-04-04,Natter Group,Logistics,Trading Algorithm,23,12000,276000
+2025-04-05,TechCorp,Finance,Data Analytics,6,1500,9000
+2025-04-05,GlobalLogistics,Manufacturing,Data Analytics,18,5000,90000
+2025-04-05,EcoEnergy,Manufacturing,Cybersecurity,3,500,1500
+2025-04-05,EcoEnergy,Manufacturing,Data Analytics,35,3000,105000
+2025-04-05,Natter Group,Manufacturing,Cybersecurity,13,1500,19500
+2025-04-06,EcoEnergy,Manufacturing,Trading Algorithm,45,5000,225000
+2025-04-06,TechCorp,Energy,Data Analytics,25,12000,300000
+2025-04-06,EcoEnergy,Manufacturing,IoT Sensors,5,12000,60000
+2025-04-06,EcoEnergy,Energy,Cloud Infrastructure,15,3000,45000
+2025-04-06,EcoEnergy,Logistics,IoT Sensors,3,1500,4500
+2025-04-07,FinServe,Energy,Cybersecurity,48,1500,72000
+2025-04-07,GlobalLogistics,Manufacturing,Data Analytics,9,1500,13500
+2025-04-08,FinServe,Manufacturing,Trading Algorithm,13,500,6500
+2025-04-08,EcoEnergy,Logistics,Cybersecurity,17,5000,85000
+2025-04-08,TechCorp,Energy,Cloud Infrastructure,24,5000,120000
+2025-04-09,TechCorp,Technology,Cloud Infrastructure,45,1500,67500
+2025-04-09,GlobalLogistics,Technology,Cybersecurity,47,1500,70500
+2025-04-09,FinServe,Finance,Data Analytics,48,500,24000
+2025-04-09,FinServe,Energy,Data Analytics,34,1500,51000
+2025-04-09,FinServe,Energy,Cybersecurity,3,500,1500
+2025-04-09,Natter Group,Manufacturing,Cybersecurity,47,3000,141000
+2025-04-09,FinServe,Logistics,IoT Sensors,46,12000,552000
+2025-04-09,Natter Group,Technology,Cybersecurity,44,500,22000
+2025-04-09,FinServe,Finance,Cloud Infrastructure,11,1500,16500
+2025-04-10,EcoEnergy,Technology,IoT Sensors,12,12000,144000
+2025-04-10,GlobalLogistics,Logistics,IoT Sensors,35,3000,105000
+2025-04-10,Natter Group,Finance,IoT Sensors,6,1500,9000
+2025-04-10,FinServe,Manufacturing,Cloud Infrastructure,5,12000,60000
+2025-04-11,Natter Group,Finance,IoT Sensors,20,3000,60000
+2025-04-11,TechCorp,Manufacturing,Cloud Infrastructure,42,12000,504000
+2025-04-11,FinServe,Logistics,Cloud Infrastructure,23,3000,69000
+2025-04-11,Natter Group,Finance,Cybersecurity,6,5000,30000
+2025-04-11,GlobalLogistics,Logistics,Cybersecurity,23,12000,276000
+2025-04-13,FinServe,Energy,Trading Algorithm,42,500,21000
+2025-04-13,GlobalLogistics,Logistics,IoT Sensors,4,1500,6000
+2025-04-13,FinServe,Technology,Data Analytics,2,1500,3000
+2025-04-13,GlobalLogistics,Energy,Cybersecurity,41,1500,61500
+2025-04-14,FinServe,Finance,IoT Sensors,3,1500,4500
+2025-04-14,TechCorp,Logistics,Cybersecurity,13,5000,65000
+2025-04-15,EcoEnergy,Logistics,Cybersecurity,35,5000,175000
+2025-04-15,FinServe,Finance,Cybersecurity,35,12000,420000
+2025-04-16,FinServe,Manufacturing,Cloud Infrastructure,27,12000,324000
+2025-04-16,Natter Group,Finance,Cybersecurity,45,500,22500
+2025-04-16,TechCorp,Logistics,IoT Sensors,8,3000,24000
+2025-04-17,EcoEnergy,Logistics,Cloud Infrastructure,49,1500,73500
+2025-04-17,TechCorp,Finance,IoT Sensors,19,1500,28500
+2025-04-18,GlobalLogistics,Technology,IoT Sensors,21,12000,252000
+2025-04-18,Natter Group,Technology,Cloud Infrastructure,26,1500,39000
+2025-04-19,Natter Group,Energy,Cloud Infrastructure,11,500,5500
+2025-04-19,EcoEnergy,Finance,Cybersecurity,11,12000,132000
+2025-04-21,GlobalLogistics,Manufacturing,Cloud Infrastructure,43,3000,129000
+2025-04-21,Natter Group,Manufacturing,Trading Algorithm,6,500,3000
+2025-04-21,TechCorp,Logistics,Data Analytics,17,5000,85000
+2025-04-21,Natter Group,Logistics,Cloud Infrastructure,23,500,11500
+2025-04-21,TechCorp,Logistics,Data Analytics,32,3000,96000
+2025-04-22,EcoEnergy,Technology,Data Analytics,48,1500,72000
+2025-04-22,TechCorp,Logistics,Cloud Infrastructure,38,12000,456000
+2025-04-22,TechCorp,Energy,Data Analytics,2,5000,10000
+2025-04-22,TechCorp,Finance,Trading Algorithm,14,12000,168000
+2025-04-23,FinServe,Manufacturing,IoT Sensors,39,1500,58500
+2025-04-23,EcoEnergy,Manufacturing,Trading Algorithm,13,1500,19500
+2025-04-23,TechCorp,Energy,Trading Algorithm,49,5000,245000
+2025-04-23,TechCorp,Manufacturing,Data Analytics,34,1500,51000
+2025-04-23,GlobalLogistics,Manufacturing,IoT Sensors,49,500,24500
+2025-04-23,GlobalLogistics,Logistics,Cybersecurity,38,500,19000
+2025-04-23,EcoEnergy,Finance,Cloud Infrastructure,32,12000,384000
+2025-04-24,Natter Group,Technology,Trading Algorithm,31,3000,93000
+2025-04-24,TechCorp,Energy,Cybersecurity,15,1500,22500
+2025-04-25,FinServe,Logistics,Trading Algorithm,48,500,24000
+2025-04-26,Natter Group,Finance,Trading Algorithm,32,3000,96000
+2025-04-26,GlobalLogistics,Logistics,Data Analytics,1,5000,5000
+2025-04-26,EcoEnergy,Energy,Cybersecurity,20,500,10000
+2025-04-27,Natter Group,Energy,Data Analytics,45,3000,135000
+2025-04-27,GlobalLogistics,Energy,IoT Sensors,26,500,13000
+2025-04-28,GlobalLogistics,Technology,IoT Sensors,26,500,13000
+2025-04-28,FinServe,Manufacturing,Data Analytics,33,1500,49500
+2025-04-28,Natter Group,Energy,Cybersecurity,46,12000,552000
+2025-04-28,Natter Group,Technology,Trading Algorithm,3,1500,4500
+2025-04-29,Natter Group,Technology,Cloud Infrastructure,34,3000,102000
+2025-04-29,GlobalLogistics,Manufacturing,Data Analytics,18,1500,27000
+2025-04-30,Natter Group,Manufacturing,Cloud Infrastructure,47,1500,70500
+2025-04-30,EcoEnergy,Technology,Cloud Infrastructure,12,12000,144000
+2025-05-01,TechCorp,Manufacturing,Data Analytics,47,3000,141000
+2025-05-01,Natter Group,Manufacturing,Cybersecurity,26,1500,39000
+2025-05-02,EcoEnergy,Logistics,Cloud Infrastructure,41,3000,123000
+2025-05-02,FinServe,Finance,IoT Sensors,32,500,16000
+2025-05-02,FinServe,Finance,IoT Sensors,38,3000,114000
+2025-05-02,TechCorp,Logistics,IoT Sensors,30,3000,90000
+2025-05-02,GlobalLogistics,Finance,Cybersecurity,22,3000,66000
+2025-05-02,TechCorp,Energy,Cybersecurity,20,5000,100000
+2025-05-03,Natter Group,Logistics,Trading Algorithm,9,3000,27000
+2025-05-04,EcoEnergy,Technology,Trading Algorithm,45,3000,135000
+2025-05-04,EcoEnergy,Manufacturing,Trading Algorithm,40,1500,60000
+2025-05-05,TechCorp,Logistics,Data Analytics,19,1500,28500
+2025-05-06,GlobalLogistics,Technology,Trading Algorithm,40,3000,120000
+2025-05-06,EcoEnergy,Logistics,Data Analytics,45,500,22500
+2025-05-06,FinServe,Manufacturing,Cloud Infrastructure,38,500,19000
+2025-05-06,TechCorp,Logistics,Data Analytics,41,3000,123000
+2025-05-06,FinServe,Manufacturing,Cloud Infrastructure,43,500,21500
+2025-05-06,FinServe,Finance,Trading Algorithm,32,5000,160000
+2025-05-07,TechCorp,Energy,Data Analytics,29,1500,43500
+2025-05-07,TechCorp,Technology,Data Analytics,26,500,13000
+2025-05-07,FinServe,Manufacturing,IoT Sensors,13,3000,39000
+2025-05-08,TechCorp,Technology,Data Analytics,40,1500,60000
+2025-05-08,TechCorp,Technology,IoT Sensors,17,1500,25500
+2025-05-08,Natter Group,Manufacturing,IoT Sensors,49,5000,245000
+2025-05-08,Natter Group,Finance,Data Analytics,10,12000,120000
+2025-05-09,GlobalLogistics,Energy,Data Analytics,14,500,7000
+2025-05-09,FinServe,Manufacturing,Cybersecurity,11,500,5500
+2025-05-09,GlobalLogistics,Logistics,Cloud Infrastructure,23,1500,34500
+2025-05-10,Natter Group,Technology,Cloud Infrastructure,9,1500,13500
+2025-05-10,FinServe,Finance,Data Analytics,5,500,2500
+2025-05-11,Natter Group,Manufacturing,Cybersecurity,3,3000,9000
+2025-05-11,Natter Group,Technology,Data Analytics,10,3000,30000
+2025-05-11,EcoEnergy,Logistics,Cloud Infrastructure,28,1500,42000
+2025-05-11,FinServe,Technology,Data Analytics,43,12000,516000
+2025-05-12,TechCorp,Manufacturing,Cybersecurity,13,5000,65000
+2025-05-13,EcoEnergy,Logistics,Cloud Infrastructure,32,12000,384000
+2025-05-13,EcoEnergy,Finance,Data Analytics,31,12000,372000
+2025-05-13,TechCorp,Manufacturing,Cybersecurity,25,1500,37500
+2025-05-13,TechCorp,Finance,Trading Algorithm,33,5000,165000
+2025-05-13,TechCorp,Manufacturing,Cloud Infrastructure,48,1500,72000
+2025-05-14,EcoEnergy,Manufacturing,IoT Sensors,47,12000,564000
+2025-05-14,Natter Group,Manufacturing,Cloud Infrastructure,36,12000,432000
+2025-05-14,GlobalLogistics,Logistics,Cloud Infrastructure,1,5000,5000
+2025-05-15,FinServe,Logistics,Cloud Infrastructure,19,500,9500
+2025-05-15,EcoEnergy,Manufacturing,Data Analytics,3,1500,4500
+2025-05-15,GlobalLogistics,Energy,Data Analytics,49,5000,245000
+2025-05-16,FinServe,Energy,Trading Algorithm,40,12000,480000
+2025-05-16,EcoEnergy,Technology,Data Analytics,15,3000,45000
+2025-05-16,FinServe,Technology,Cloud Infrastructure,3,12000,36000
+2025-05-17,GlobalLogistics,Finance,Cloud Infrastructure,28,3000,84000
+2025-05-17,Natter Group,Finance,IoT Sensors,1,1500,1500
+2025-05-18,Natter Group,Manufacturing,Cloud Infrastructure,38,3000,114000
+2025-05-19,GlobalLogistics,Technology,Trading Algorithm,11,500,5500
+2025-05-19,EcoEnergy,Logistics,IoT Sensors,14,500,7000
+2025-05-20,TechCorp,Technology,Cybersecurity,28,5000,140000
+2025-05-20,EcoEnergy,Finance,Cloud Infrastructure,44,500,22000
+2025-05-21,GlobalLogistics,Manufacturing,IoT Sensors,20,3000,60000
+2025-05-21,GlobalLogistics,Finance,Trading Algorithm,17,3000,51000
+2025-05-22,EcoEnergy,Finance,Cybersecurity,16,1500,24000
+2025-05-22,Natter Group,Finance,Cybersecurity,48,3000,144000
+2025-05-23,EcoEnergy,Manufacturing,Cybersecurity,25,12000,300000
+2025-05-23,Natter Group,Energy,Cloud Infrastructure,17,5000,85000
+2025-05-23,Natter Group,Finance,IoT Sensors,22,500,11000
+2025-05-24,EcoEnergy,Technology,Trading Algorithm,19,1500,28500
+2025-05-24,Natter Group,Finance,Trading Algorithm,8,1500,12000
+2025-05-24,EcoEnergy,Technology,Trading Algorithm,25,3000,75000
+2025-05-24,GlobalLogistics,Logistics,Data Analytics,27,3000,81000
+2025-05-24,EcoEnergy,Logistics,IoT Sensors,28,3000,84000
+2025-05-24,TechCorp,Manufacturing,Cloud Infrastructure,22,5000,110000
+2025-05-24,GlobalLogistics,Technology,IoT Sensors,47,500,23500
+2025-05-25,Natter Group,Technology,Data Analytics,30,1500,45000
+2025-05-25,GlobalLogistics,Manufacturing,Data Analytics,40,3000,120000
+2025-05-25,TechCorp,Finance,Cybersecurity,25,1500,37500
+2025-05-25,EcoEnergy,Manufacturing,Data Analytics,8,3000,24000
+2025-05-25,GlobalLogistics,Finance,Cybersecurity,3,500,1500
+2025-05-26,TechCorp,Manufacturing,Data Analytics,7,3000,21000
+2025-05-26,TechCorp,Finance,Data Analytics,39,500,19500
+2025-05-26,Natter Group,Technology,Cybersecurity,23,3000,69000
+2025-05-27,TechCorp,Finance,IoT Sensors,30,500,15000
+2025-05-27,TechCorp,Manufacturing,Trading Algorithm,33,500,16500
+2025-05-27,EcoEnergy,Logistics,Cybersecurity,6,5000,30000
+2025-05-27,GlobalLogistics,Technology,Cybersecurity,18,500,9000
+2025-05-27,FinServe,Technology,IoT Sensors,30,500,15000
+2025-05-27,FinServe,Technology,Data Analytics,16,5000,80000
+2025-05-28,FinServe,Logistics,Data Analytics,30,5000,150000
+2025-05-28,EcoEnergy,Logistics,Trading Algorithm,37,12000,444000
+2025-05-28,TechCorp,Logistics,Cloud Infrastructure,30,500,15000
+2025-05-29,GlobalLogistics,Manufacturing,Data Analytics,37,500,18500
+2025-05-30,EcoEnergy,Logistics,Cloud Infrastructure,44,1500,66000
+2025-05-30,EcoEnergy,Logistics,IoT Sensors,11,500,5500
+2025-05-30,Natter Group,Technology,Trading Algorithm,9,5000,45000
+2025-05-31,TechCorp,Manufacturing,IoT Sensors,47,3000,141000
+2025-05-31,GlobalLogistics,Technology,Cybersecurity,42,500,21000
+2025-05-31,TechCorp,Finance,Cloud Infrastructure,10,12000,120000
+2025-05-31,Natter Group,Finance,IoT Sensors,32,1500,48000
+2025-05-31,EcoEnergy,Logistics,Cybersecurity,18,1500,27000
+2025-06-01,TechCorp,Manufacturing,Cloud Infrastructure,21,5000,105000
+2025-06-01,GlobalLogistics,Manufacturing,Trading Algorithm,21,12000,252000
+2025-06-01,Natter Group,Manufacturing,Data Analytics,11,12000,132000
+2025-06-01,Natter Group,Energy,Cloud Infrastructure,27,500,13500
+2025-06-01,Natter Group,Energy,Cybersecurity,19,1500,28500
+2025-06-01,TechCorp,Technology,Trading Algorithm,10,12000,120000
+2025-06-02,TechCorp,Finance,Trading Algorithm,13,3000,39000
+2025-06-02,EcoEnergy,Finance,Trading Algorithm,32,5000,160000
+2025-06-03,TechCorp,Energy,IoT Sensors,9,5000,45000
+2025-06-03,GlobalLogistics,Logistics,Cloud Infrastructure,19,500,9500
+2025-06-03,FinServe,Finance,Cybersecurity,7,12000,84000
+2025-06-04,EcoEnergy,Finance,Data Analytics,3,5000,15000
+2025-06-04,GlobalLogistics,Technology,IoT Sensors,31,3000,93000
+2025-06-05,FinServe,Energy,Cybersecurity,34,3000,102000
+2025-06-06,EcoEnergy,Finance,Trading Algorithm,47,1500,70500
+2025-06-07,Natter Group,Manufacturing,Data Analytics,43,12000,516000
+2025-06-07,EcoEnergy,Finance,Data Analytics,2,12000,24000
+2025-06-07,Natter Group,Energy,IoT Sensors,19,5000,95000
+2025-06-09,TechCorp,Technology,Cybersecurity,24,1500,36000
+2025-06-09,GlobalLogistics,Energy,Data Analytics,25,12000,300000
+2025-06-09,Natter Group,Finance,Cloud Infrastructure,8,1500,12000
+2025-06-09,EcoEnergy,Manufacturing,Cloud Infrastructure,20,1500,30000
+2025-06-09,EcoEnergy,Logistics,Trading Algorithm,2,5000,10000
+2025-06-09,FinServe,Energy,Data Analytics,7,3000,21000
+2025-06-09,EcoEnergy,Logistics,Data Analytics,12,500,6000
+2025-06-10,GlobalLogistics,Energy,Cybersecurity,6,5000,30000
+2025-06-10,Natter Group,Logistics,Cloud Infrastructure,7,12000,84000
+2025-06-10,Natter Group,Energy,Data Analytics,42,500,21000
+2025-06-10,TechCorp,Energy,Cybersecurity,2,5000,10000
+2025-06-11,FinServe,Finance,Cybersecurity,20,500,10000
+2025-06-11,EcoEnergy,Technology,Trading Algorithm,15,3000,45000
+2025-06-12,TechCorp,Finance,Cloud Infrastructure,24,12000,288000
+2025-06-12,FinServe,Logistics,Cloud Infrastructure,41,1500,61500
+2025-06-12,GlobalLogistics,Technology,Cloud Infrastructure,38,3000,114000
+2025-06-12,EcoEnergy,Manufacturing,Data Analytics,18,1500,27000
+2025-06-13,Natter Group,Technology,Data Analytics,36,3000,108000
+2025-06-13,Natter Group,Finance,Trading Algorithm,10,1500,15000
+2025-06-13,EcoEnergy,Manufacturing,Data Analytics,15,3000,45000
+2025-06-14,TechCorp,Manufacturing,Cybersecurity,9,1500,13500
+2025-06-14,EcoEnergy,Technology,IoT Sensors,15,3000,45000
+2025-06-14,FinServe,Finance,IoT Sensors,12,500,6000
+2025-06-15,Natter Group,Manufacturing,Cloud Infrastructure,14,3000,42000
+2025-06-16,Natter Group,Technology,IoT Sensors,7,500,3500
+2025-06-16,FinServe,Manufacturing,IoT Sensors,36,12000,432000
+2025-06-17,GlobalLogistics,Logistics,Trading Algorithm,29,12000,348000
+2025-06-17,GlobalLogistics,Logistics,IoT Sensors,27,500,13500
+2025-06-18,EcoEnergy,Finance,IoT Sensors,17,500,8500
+2025-06-19,GlobalLogistics,Manufacturing,IoT Sensors,6,3000,18000
+2025-06-19,TechCorp,Logistics,Cybersecurity,3,1500,4500
+2025-06-19,GlobalLogistics,Finance,Cloud Infrastructure,49,500,24500
+2025-06-19,Natter Group,Logistics,IoT Sensors,15,12000,180000
+2025-06-19,EcoEnergy,Manufacturing,IoT Sensors,31,3000,93000
+2025-06-19,TechCorp,Energy,Cloud Infrastructure,46,5000,230000
+2025-06-20,EcoEnergy,Finance,Cybersecurity,11,3000,33000
+2025-06-21,EcoEnergy,Energy,Cybersecurity,25,1500,37500
+2025-06-21,FinServe,Finance,Cybersecurity,23,5000,115000
+2025-06-21,FinServe,Technology,Cloud Infrastructure,8,3000,24000
+2025-06-21,GlobalLogistics,Energy,IoT Sensors,29,1500,43500
+2025-06-22,FinServe,Technology,Data Analytics,23,500,11500
+2025-06-22,Natter Group,Logistics,Cybersecurity,28,500,14000
+2025-06-22,GlobalLogistics,Energy,IoT Sensors,17,3000,51000
+2025-06-22,EcoEnergy,Finance,Data Analytics,22,12000,264000
+2025-06-22,GlobalLogistics,Manufacturing,Cybersecurity,42,5000,210000
+2025-06-22,FinServe,Logistics,Cybersecurity,9,500,4500
+2025-06-23,EcoEnergy,Energy,Cloud Infrastructure,47,5000,235000
+2025-06-23,EcoEnergy,Energy,Cybersecurity,13,12000,156000
+2025-06-24,Natter Group,Logistics,IoT Sensors,22,5000,110000
+2025-06-25,TechCorp,Finance,IoT Sensors,1,5000,5000
+2025-06-25,FinServe,Finance,Cloud Infrastructure,4,12000,48000
+2025-06-26,GlobalLogistics,Finance,IoT Sensors,31,12000,372000
+2025-06-26,TechCorp,Logistics,Cybersecurity,46,12000,552000
+2025-06-26,TechCorp,Energy,Cloud Infrastructure,35,500,17500
+2025-06-26,GlobalLogistics,Energy,IoT Sensors,28,3000,84000
+2025-06-27,Natter Group,Logistics,IoT Sensors,33,12000,396000
+2025-06-27,FinServe,Technology,Trading Algorithm,3,500,1500
+2025-06-28,FinServe,Logistics,Cloud Infrastructure,43,1500,64500
+2025-06-28,TechCorp,Logistics,Cybersecurity,27,3000,81000
+2025-06-29,Natter Group,Finance,Cloud Infrastructure,46,500,23000
+2025-06-29,EcoEnergy,Energy,Cybersecurity,5,3000,15000
+2025-06-29,EcoEnergy,Manufacturing,Trading Algorithm,22,500,11000
+2025-06-29,EcoEnergy,Finance,Trading Algorithm,32,3000,96000
+2025-06-29,TechCorp,Technology,Cybersecurity,28,1500,42000
+2025-06-30,GlobalLogistics,Energy,Trading Algorithm,40,5000,200000
+2025-06-30,GlobalLogistics,Finance,Data Analytics,21,5000,105000
+2025-07-01,EcoEnergy,Finance,Data Analytics,2,500,1000
+2025-07-02,EcoEnergy,Energy,Data Analytics,19,3000,57000
+2025-07-02,FinServe,Logistics,IoT Sensors,35,5000,175000
+2025-07-03,TechCorp,Energy,Data Analytics,31,500,15500
+2025-07-03,EcoEnergy,Logistics,IoT Sensors,22,5000,110000
+2025-07-03,FinServe,Finance,Trading Algorithm,28,500,14000
+2025-07-04,Natter Group,Technology,Trading Algorithm,39,5000,195000
+2025-07-05,GlobalLogistics,Energy,IoT Sensors,37,3000,111000
+2025-07-05,TechCorp,Logistics,Cybersecurity,17,500,8500
+2025-07-05,TechCorp,Manufacturing,Trading Algorithm,5,3000,15000
+2025-07-06,TechCorp,Manufacturing,Data Analytics,24,5000,120000
+2025-07-06,EcoEnergy,Finance,Trading Algorithm,46,3000,138000
+2025-07-06,TechCorp,Energy,IoT Sensors,33,1500,49500
+2025-07-06,EcoEnergy,Logistics,Data Analytics,17,500,8500
+2025-07-06,EcoEnergy,Manufacturing,Data Analytics,9,5000,45000
+2025-07-07,GlobalLogistics,Logistics,Data Analytics,2,3000,6000
+2025-07-07,EcoEnergy,Energy,Cloud Infrastructure,47,12000,564000
+2025-07-07,FinServe,Logistics,Data Analytics,22,500,11000
+2025-07-08,FinServe,Energy,Cloud Infrastructure,32,3000,96000
+2025-07-08,EcoEnergy,Logistics,Cloud Infrastructure,35,1500,52500
+2025-07-09,EcoEnergy,Energy,Cybersecurity,19,3000,57000
+2025-07-09,TechCorp,Logistics,IoT Sensors,17,5000,85000
+2025-07-09,Natter Group,Energy,Cybersecurity,37,12000,444000
+2025-07-09,Natter Group,Energy,Cybersecurity,43,500,21500
+2025-07-09,GlobalLogistics,Manufacturing,Cybersecurity,7,12000,84000
+2025-07-09,GlobalLogistics,Energy,Cloud Infrastructure,21,500,10500
+2025-07-10,FinServe,Finance,IoT Sensors,25,12000,300000
+2025-07-10,GlobalLogistics,Manufacturing,IoT Sensors,8,5000,40000
+2025-07-10,GlobalLogistics,Manufacturing,Cloud Infrastructure,7,3000,21000
+2025-07-11,TechCorp,Logistics,Cloud Infrastructure,11,5000,55000
+2025-07-11,FinServe,Finance,IoT Sensors,41,1500,61500
+2025-07-11,GlobalLogistics,Technology,Cybersecurity,15,1500,22500
+2025-07-11,EcoEnergy,Manufacturing,IoT Sensors,28,5000,140000
+2025-07-11,TechCorp,Technology,IoT Sensors,23,3000,69000
+2025-07-11,EcoEnergy,Energy,Cloud Infrastructure,41,500,20500
+2025-07-11,TechCorp,Energy,Cloud Infrastructure,25,12000,300000
+2025-07-13,FinServe,Technology,IoT Sensors,29,5000,145000
+2025-07-13,Natter Group,Manufacturing,Trading Algorithm,46,5000,230000
+2025-07-13,FinServe,Logistics,Cybersecurity,48,1500,72000
+2025-07-14,FinServe,Logistics,Cloud Infrastructure,5,500,2500
+2025-07-14,GlobalLogistics,Manufacturing,Trading Algorithm,41,12000,492000
+2025-07-14,GlobalLogistics,Finance,Data Analytics,7,5000,35000
+2025-07-15,FinServe,Technology,Data Analytics,37,1500,55500
+2025-07-15,Natter Group,Logistics,Cloud Infrastructure,22,5000,110000
+2025-07-16,Natter Group,Finance,Trading Algorithm,17,1500,25500
+2025-07-16,EcoEnergy,Energy,Cloud Infrastructure,36,5000,180000
+2025-07-17,TechCorp,Finance,IoT Sensors,32,5000,160000
+2025-07-17,Natter Group,Manufacturing,Cybersecurity,23,3000,69000
+2025-07-17,TechCorp,Technology,Trading Algorithm,49,12000,588000
+2025-07-17,Natter Group,Technology,IoT Sensors,5,3000,15000
+2025-07-18,FinServe,Manufacturing,IoT Sensors,33,12000,396000
+2025-07-20,TechCorp,Manufacturing,Cloud Infrastructure,36,500,18000
+2025-07-20,FinServe,Technology,Trading Algorithm,11,5000,55000
+2025-07-20,FinServe,Logistics,Data Analytics,23,500,11500
+2025-07-21,Natter Group,Manufacturing,Cloud Infrastructure,4,12000,48000
+2025-07-21,TechCorp,Logistics,Cloud Infrastructure,22,5000,110000
+2025-07-21,GlobalLogistics,Manufacturing,IoT Sensors,11,5000,55000
+2025-07-21,FinServe,Finance,IoT Sensors,9,12000,108000
+2025-07-22,GlobalLogistics,Technology,Trading Algorithm,30,500,15000
+2025-07-22,EcoEnergy,Energy,IoT Sensors,28,12000,336000
+2025-07-22,FinServe,Logistics,IoT Sensors,47,500,23500
+2025-07-23,FinServe,Finance,Trading Algorithm,24,1500,36000
+2025-07-24,EcoEnergy,Logistics,Data Analytics,15,5000,75000
+2025-07-24,FinServe,Energy,Data Analytics,22,12000,264000
+2025-07-25,EcoEnergy,Energy,IoT Sensors,49,5000,245000
+2025-07-25,EcoEnergy,Finance,Cloud Infrastructure,32,1500,48000
+2025-07-26,Natter Group,Finance,Cloud Infrastructure,30,500,15000
+2025-07-26,FinServe,Finance,Cloud Infrastructure,35,1500,52500
+2025-07-26,Natter Group,Finance,Data Analytics,9,1500,13500
+2025-07-27,Natter Group,Logistics,Trading Algorithm,26,3000,78000
+2025-07-27,GlobalLogistics,Manufacturing,Cybersecurity,42,5000,210000
+2025-07-27,Natter Group,Energy,Trading Algorithm,19,1500,28500
+2025-07-31,Natter Group,Logistics,IoT Sensors,46,12000,552000
+2025-07-31,Natter Group,Manufacturing,Cybersecurity,12,3000,36000
+2025-07-31,TechCorp,Manufacturing,Data Analytics,24,3000,72000
+2025-08-01,FinServe,Finance,Data Analytics,17,1500,25500
+2025-08-01,EcoEnergy,Energy,Cybersecurity,41,3000,123000
+2025-08-02,EcoEnergy,Energy,Cybersecurity,42,500,21000
+2025-08-02,FinServe,Technology,Cloud Infrastructure,21,1500,31500
+2025-08-02,FinServe,Finance,Data Analytics,47,1500,70500
+2025-08-03,EcoEnergy,Finance,Trading Algorithm,49,1500,73500
+2025-08-03,Natter Group,Energy,Cloud Infrastructure,19,1500,28500
+2025-08-03,EcoEnergy,Logistics,Trading Algorithm,34,3000,102000
+2025-08-03,GlobalLogistics,Finance,IoT Sensors,48,500,24000
+2025-08-03,TechCorp,Finance,Cybersecurity,10,3000,30000
+2025-08-04,FinServe,Logistics,Trading Algorithm,17,5000,85000
+2025-08-04,GlobalLogistics,Logistics,Trading Algorithm,1,3000,3000
+2025-08-05,FinServe,Technology,Cybersecurity,26,500,13000
+2025-08-05,Natter Group,Manufacturing,Data Analytics,5,12000,60000
+2025-08-05,EcoEnergy,Technology,Cybersecurity,49,3000,147000
+2025-08-05,TechCorp,Technology,IoT Sensors,10,5000,50000
+2025-08-05,GlobalLogistics,Manufacturing,IoT Sensors,24,3000,72000
+2025-08-05,FinServe,Energy,Trading Algorithm,24,1500,36000
+2025-08-06,GlobalLogistics,Manufacturing,Cloud Infrastructure,20,1500,30000
+2025-08-06,TechCorp,Logistics,IoT Sensors,17,500,8500
+2025-08-06,GlobalLogistics,Technology,Trading Algorithm,49,500,24500
+2025-08-06,GlobalLogistics,Technology,Data Analytics,28,12000,336000
+2025-08-06,Natter Group,Finance,Cloud Infrastructure,27,1500,40500
+2025-08-08,GlobalLogistics,Manufacturing,Data Analytics,29,5000,145000
+2025-08-08,EcoEnergy,Finance,Data Analytics,40,5000,200000
+2025-08-08,FinServe,Finance,IoT Sensors,19,12000,228000
+2025-08-08,EcoEnergy,Energy,IoT Sensors,6,5000,30000
+2025-08-08,FinServe,Manufacturing,Cloud Infrastructure,13,3000,39000
+2025-08-08,Natter Group,Finance,IoT Sensors,8,500,4000
+2025-08-08,EcoEnergy,Energy,Data Analytics,15,12000,180000
+2025-08-09,EcoEnergy,Technology,Data Analytics,22,3000,66000
+2025-08-10,GlobalLogistics,Logistics,Trading Algorithm,9,500,4500
+2025-08-10,FinServe,Energy,Cybersecurity,8,5000,40000
+2025-08-10,Natter Group,Finance,Cloud Infrastructure,28,3000,84000
+2025-08-11,GlobalLogistics,Manufacturing,Trading Algorithm,42,12000,504000
+2025-08-11,Natter Group,Manufacturing,Cloud Infrastructure,28,5000,140000
+2025-08-11,EcoEnergy,Finance,Cybersecurity,49,12000,588000
+2025-08-11,GlobalLogistics,Manufacturing,Cybersecurity,23,5000,115000
+2025-08-11,EcoEnergy,Finance,Cloud Infrastructure,46,3000,138000
+2025-08-12,FinServe,Logistics,Cloud Infrastructure,22,12000,264000
+2025-08-12,TechCorp,Energy,IoT Sensors,39,1500,58500
+2025-08-12,FinServe,Manufacturing,Trading Algorithm,25,500,12500
+2025-08-12,Natter Group,Logistics,Trading Algorithm,34,1500,51000
+2025-08-13,EcoEnergy,Technology,Data Analytics,16,500,8000
+2025-08-13,EcoEnergy,Manufacturing,Cybersecurity,27,3000,81000
+2025-08-13,TechCorp,Manufacturing,Data Analytics,3,1500,4500
+2025-08-13,GlobalLogistics,Technology,Data Analytics,22,3000,66000
+2025-08-14,TechCorp,Energy,IoT Sensors,45,500,22500
+2025-08-14,FinServe,Logistics,Data Analytics,40,3000,120000
+2025-08-14,TechCorp,Energy,Data Analytics,16,5000,80000
+2025-08-15,FinServe,Logistics,Data Analytics,44,12000,528000
+2025-08-15,GlobalLogistics,Energy,Data Analytics,31,5000,155000
+2025-08-15,TechCorp,Finance,Trading Algorithm,9,3000,27000
+2025-08-15,TechCorp,Logistics,IoT Sensors,29,5000,145000
+2025-08-15,GlobalLogistics,Energy,Data Analytics,43,12000,516000
+2025-08-16,FinServe,Energy,Cloud Infrastructure,44,3000,132000
+2025-08-16,GlobalLogistics,Finance,IoT Sensors,31,12000,372000
+2025-08-17,GlobalLogistics,Finance,Trading Algorithm,22,1500,33000
+2025-08-17,TechCorp,Technology,Cybersecurity,17,3000,51000
+2025-08-17,EcoEnergy,Finance,Cloud Infrastructure,49,12000,588000
+2025-08-17,EcoEnergy,Logistics,Cloud Infrastructure,8,1500,12000
+2025-08-17,FinServe,Manufacturing,Data Analytics,48,12000,576000
+2025-08-18,TechCorp,Manufacturing,Cybersecurity,3,5000,15000
+2025-08-18,TechCorp,Logistics,Data Analytics,22,3000,66000
+2025-08-19,EcoEnergy,Technology,Trading Algorithm,21,5000,105000
+2025-08-19,GlobalLogistics,Technology,IoT Sensors,36,500,18000
+2025-08-19,TechCorp,Technology,Cybersecurity,10,500,5000
+2025-08-19,TechCorp,Manufacturing,Trading Algorithm,18,5000,90000
+2025-08-19,Natter Group,Energy,Data Analytics,12,1500,18000
+2025-08-21,EcoEnergy,Energy,Trading Algorithm,15,12000,180000
+2025-08-21,GlobalLogistics,Energy,Data Analytics,9,3000,27000
+2025-08-21,EcoEnergy,Finance,IoT Sensors,39,12000,468000
+2025-08-21,EcoEnergy,Finance,Trading Algorithm,1,5000,5000
+2025-08-21,Natter Group,Energy,Data Analytics,19,12000,228000
+2025-08-21,Natter Group,Technology,IoT Sensors,5,12000,60000
+2025-08-21,Natter Group,Manufacturing,Cybersecurity,46,1500,69000
+2025-08-21,FinServe,Finance,Trading Algorithm,42,500,21000
+2025-08-22,Natter Group,Logistics,IoT Sensors,23,1500,34500
+2025-08-23,EcoEnergy,Energy,IoT Sensors,19,1500,28500
+2025-08-23,FinServe,Manufacturing,Trading Algorithm,38,500,19000
+2025-08-24,Natter Group,Logistics,Cybersecurity,21,1500,31500
+2025-08-24,TechCorp,Technology,Cybersecurity,16,3000,48000
+2025-08-24,TechCorp,Manufacturing,IoT Sensors,19,500,9500
+2025-08-25,TechCorp,Manufacturing,Trading Algorithm,30,1500,45000
+2025-08-25,TechCorp,Finance,Data Analytics,20,5000,100000
+2025-08-25,FinServe,Logistics,Data Analytics,34,3000,102000
+2025-08-26,FinServe,Manufacturing,Cybersecurity,30,12000,360000
+2025-08-26,FinServe,Logistics,Cloud Infrastructure,6,1500,9000
+2025-08-26,EcoEnergy,Manufacturing,IoT Sensors,17,1500,25500
+2025-08-27,EcoEnergy,Energy,IoT Sensors,4,5000,20000
+2025-08-27,FinServe,Finance,Trading Algorithm,9,3000,27000
+2025-08-27,TechCorp,Manufacturing,Cloud Infrastructure,13,1500,19500
+2025-08-27,Natter Group,Logistics,Cybersecurity,2,1500,3000
+2025-08-27,Natter Group,Finance,Data Analytics,38,1500,57000
+2025-08-28,GlobalLogistics,Technology,Data Analytics,46,5000,230000
+2025-08-28,FinServe,Finance,Cybersecurity,29,1500,43500
+2025-08-28,TechCorp,Logistics,Data Analytics,8,3000,24000
+2025-08-29,EcoEnergy,Energy,Trading Algorithm,43,12000,516000
+2025-08-30,Natter Group,Technology,Trading Algorithm,26,12000,312000
+2025-08-30,Natter Group,Technology,Cloud Infrastructure,16,12000,192000
+2025-08-30,GlobalLogistics,Logistics,IoT Sensors,1,5000,5000
+2025-08-30,Natter Group,Energy,Cybersecurity,8,500,4000
+2025-08-31,GlobalLogistics,Technology,Data Analytics,4,12000,48000
+2025-08-31,FinServe,Finance,Trading Algorithm,38,12000,456000
+2025-09-01,EcoEnergy,Manufacturing,IoT Sensors,25,5000,125000
+2025-09-03,TechCorp,Finance,Cloud Infrastructure,40,500,20000
+2025-09-03,FinServe,Manufacturing,Trading Algorithm,21,5000,105000
+2025-09-04,Natter Group,Technology,Cloud Infrastructure,16,12000,192000
+2025-09-04,TechCorp,Manufacturing,Trading Algorithm,38,500,19000
+2025-09-04,FinServe,Energy,IoT Sensors,43,12000,516000
+2025-09-04,FinServe,Logistics,IoT Sensors,39,5000,195000
+2025-09-04,EcoEnergy,Logistics,Trading Algorithm,27,500,13500
+2025-09-04,Natter Group,Energy,IoT Sensors,2,500,1000
+2025-09-06,Natter Group,Manufacturing,Trading Algorithm,32,5000,160000
+2025-09-06,GlobalLogistics,Manufacturing,Cloud Infrastructure,14,500,7000
+2025-09-06,EcoEnergy,Technology,Cloud Infrastructure,26,3000,78000
+2025-09-06,GlobalLogistics,Technology,Cloud Infrastructure,8,500,4000
+2025-09-07,FinServe,Energy,Trading Algorithm,40,1500,60000
+2025-09-07,TechCorp,Technology,Data Analytics,22,12000,264000
+2025-09-07,GlobalLogistics,Logistics,Trading Algorithm,48,12000,576000
+2025-09-08,EcoEnergy,Technology,Trading Algorithm,22,500,11000
+2025-09-08,Natter Group,Energy,IoT Sensors,12,500,6000
+2025-09-09,FinServe,Technology,Cybersecurity,28,500,14000
+2025-09-09,FinServe,Finance,Data Analytics,23,12000,276000
+2025-09-09,GlobalLogistics,Technology,Cybersecurity,37,1500,55500
+2025-09-09,EcoEnergy,Technology,Cybersecurity,31,12000,372000
+2025-09-09,EcoEnergy,Logistics,Trading Algorithm,42,3000,126000
+2025-09-09,GlobalLogistics,Technology,Cybersecurity,6,12000,72000
+2025-09-09,GlobalLogistics,Manufacturing,Data Analytics,32,3000,96000
+2025-09-10,Natter Group,Energy,Data Analytics,12,500,6000
+2025-09-10,Natter Group,Manufacturing,Cloud Infrastructure,1,500,500
+2025-09-10,FinServe,Manufacturing,Data Analytics,29,5000,145000
+2025-09-10,Natter Group,Technology,Data Analytics,15,500,7500
+2025-09-10,Natter Group,Technology,Data Analytics,39,3000,117000
+2025-09-10,EcoEnergy,Logistics,IoT Sensors,22,500,11000
+2025-09-11,EcoEnergy,Energy,Data Analytics,34,12000,408000
+2025-09-11,FinServe,Energy,Cloud Infrastructure,15,1500,22500
+2025-09-11,GlobalLogistics,Energy,Trading Algorithm,28,12000,336000
+2025-09-12,EcoEnergy,Manufacturing,Data Analytics,29,12000,348000
+2025-09-12,EcoEnergy,Logistics,Cloud Infrastructure,28,1500,42000
+2025-09-12,GlobalLogistics,Technology,Data Analytics,19,12000,228000
+2025-09-13,TechCorp,Manufacturing,IoT Sensors,12,500,6000
+2025-09-13,FinServe,Technology,Data Analytics,49,5000,245000
+2025-09-14,GlobalLogistics,Energy,IoT Sensors,30,3000,90000
+2025-09-14,TechCorp,Logistics,Data Analytics,25,1500,37500
+2025-09-14,GlobalLogistics,Manufacturing,Trading Algorithm,46,3000,138000
+2025-09-15,GlobalLogistics,Energy,IoT Sensors,18,500,9000
+2025-09-15,GlobalLogistics,Energy,Cloud Infrastructure,32,12000,384000
+2025-09-16,Natter Group,Energy,Data Analytics,2,3000,6000
+2025-09-16,Natter Group,Energy,Cybersecurity,35,1500,52500
+2025-09-16,GlobalLogistics,Technology,IoT Sensors,27,12000,324000
+2025-09-16,TechCorp,Logistics,Data Analytics,29,3000,87000
+2025-09-16,EcoEnergy,Manufacturing,Cloud Infrastructure,42,1500,63000
+2025-09-17,GlobalLogistics,Logistics,Data Analytics,42,3000,126000
+2025-09-17,EcoEnergy,Technology,Trading Algorithm,35,12000,420000
+2025-09-18,GlobalLogistics,Finance,IoT Sensors,48,12000,576000
+2025-09-19,EcoEnergy,Manufacturing,Cloud Infrastructure,22,500,11000
+2025-09-19,EcoEnergy,Energy,Trading Algorithm,34,500,17000
+2025-09-20,FinServe,Manufacturing,IoT Sensors,9,1500,13500
+2025-09-21,Natter Group,Energy,Cloud Infrastructure,21,5000,105000
+2025-09-21,EcoEnergy,Finance,Data Analytics,29,3000,87000
+2025-09-21,TechCorp,Technology,Trading Algorithm,43,12000,516000
+2025-09-21,Natter Group,Technology,Data Analytics,42,3000,126000
+2025-09-21,TechCorp,Manufacturing,Cloud Infrastructure,31,3000,93000
+2025-09-21,EcoEnergy,Finance,Trading Algorithm,15,500,7500
+2025-09-22,GlobalLogistics,Manufacturing,Cybersecurity,12,500,6000
+2025-09-22,EcoEnergy,Energy,Cybersecurity,10,5000,50000
+2025-09-24,GlobalLogistics,Energy,Trading Algorithm,11,500,5500
+2025-09-24,TechCorp,Finance,Data Analytics,10,500,5000
+2025-09-25,FinServe,Manufacturing,Cybersecurity,18,5000,90000
+2025-09-25,TechCorp,Finance,Trading Algorithm,46,12000,552000
+2025-09-25,Natter Group,Technology,IoT Sensors,46,12000,552000
+2025-09-25,EcoEnergy,Technology,Trading Algorithm,12,500,6000
+2025-09-25,FinServe,Manufacturing,Trading Algorithm,29,5000,145000
+2025-09-26,FinServe,Manufacturing,Trading Algorithm,40,5000,200000
+2025-09-27,Natter Group,Manufacturing,Cloud Infrastructure,29,12000,348000
+2025-09-28,GlobalLogistics,Manufacturing,Data Analytics,26,3000,78000
+2025-09-28,TechCorp,Manufacturing,Cybersecurity,17,3000,51000
+2025-09-28,Natter Group,Finance,Cloud Infrastructure,44,1500,66000
+2025-09-28,EcoEnergy,Energy,Data Analytics,48,5000,240000
+2025-09-29,FinServe,Logistics,Cloud Infrastructure,7,500,3500
+2025-09-29,Natter Group,Manufacturing,Cloud Infrastructure,45,500,22500
+2025-09-30,EcoEnergy,Technology,Cloud Infrastructure,3,12000,36000
+2025-09-30,FinServe,Finance,IoT Sensors,19,3000,57000
+2025-09-30,EcoEnergy,Manufacturing,IoT Sensors,15,12000,180000
+2025-09-30,TechCorp,Technology,Data Analytics,48,5000,240000
+2025-10-01,EcoEnergy,Energy,IoT Sensors,49,1500,73500
+2025-10-01,GlobalLogistics,Technology,Data Analytics,47,1500,70500
+2025-10-02,FinServe,Energy,Data Analytics,44,500,22000
+2025-10-02,TechCorp,Logistics,Trading Algorithm,8,3000,24000
+2025-10-02,TechCorp,Logistics,Cybersecurity,49,3000,147000
+2025-10-04,EcoEnergy,Logistics,Cloud Infrastructure,24,5000,120000
+2025-10-04,TechCorp,Manufacturing,Cybersecurity,49,3000,147000
+2025-10-04,FinServe,Manufacturing,Cloud Infrastructure,36,1500,54000
+2025-10-04,EcoEnergy,Manufacturing,Cloud Infrastructure,26,12000,312000
+2025-10-04,TechCorp,Logistics,Cloud Infrastructure,25,3000,75000
+2025-10-04,TechCorp,Logistics,Data Analytics,13,1500,19500
+2025-10-05,Natter Group,Finance,Data Analytics,46,3000,138000
+2025-10-06,Natter Group,Energy,Trading Algorithm,2,3000,6000
+2025-10-06,EcoEnergy,Manufacturing,Trading Algorithm,12,1500,18000
+2025-10-07,Natter Group,Technology,Trading Algorithm,40,12000,480000
+2025-10-07,TechCorp,Energy,Cybersecurity,11,12000,132000
+2025-10-07,GlobalLogistics,Manufacturing,Data Analytics,37,1500,55500
+2025-10-07,FinServe,Technology,Cybersecurity,39,12000,468000
+2025-10-07,GlobalLogistics,Manufacturing,Cybersecurity,45,5000,225000
+2025-10-08,EcoEnergy,Technology,Cybersecurity,15,12000,180000
+2025-10-08,TechCorp,Technology,Data Analytics,29,5000,145000
+2025-10-09,Natter Group,Technology,Trading Algorithm,46,12000,552000
+2025-10-09,FinServe,Technology,IoT Sensors,38,12000,456000
+2025-10-09,Natter Group,Technology,Trading Algorithm,46,500,23000
+2025-10-10,Natter Group,Logistics,Cloud Infrastructure,14,500,7000
+2025-10-10,GlobalLogistics,Energy,Cybersecurity,37,12000,444000
+2025-10-10,FinServe,Technology,Data Analytics,45,3000,135000
+2025-10-10,Natter Group,Manufacturing,Cloud Infrastructure,40,500,20000
+2025-10-10,EcoEnergy,Energy,Cybersecurity,32,3000,96000
+2025-10-11,Natter Group,Energy,Cybersecurity,1,12000,12000
+2025-10-11,GlobalLogistics,Manufacturing,Trading Algorithm,38,12000,456000
+2025-10-11,Natter Group,Logistics,Trading Algorithm,4,5000,20000
+2025-10-11,TechCorp,Energy,Cloud Infrastructure,15,500,7500
+2025-10-12,Natter Group,Energy,Cloud Infrastructure,15,5000,75000
+2025-10-12,EcoEnergy,Finance,IoT Sensors,38,12000,456000
+2025-10-12,GlobalLogistics,Finance,Trading Algorithm,45,3000,135000
+2025-10-13,GlobalLogistics,Technology,Cloud Infrastructure,20,12000,240000
+2025-10-13,EcoEnergy,Technology,Data Analytics,37,12000,444000
+2025-10-13,FinServe,Manufacturing,Data Analytics,5,5000,25000
+2025-10-13,FinServe,Energy,Cybersecurity,37,3000,111000
+2025-10-13,FinServe,Logistics,Data Analytics,28,12000,336000
+2025-10-15,GlobalLogistics,Manufacturing,IoT Sensors,15,1500,22500
+2025-10-15,Natter Group,Technology,IoT Sensors,20,12000,240000
+2025-10-15,FinServe,Manufacturing,Trading Algorithm,37,5000,185000
+2025-10-16,FinServe,Technology,Cloud Infrastructure,30,1500,45000
+2025-10-16,Natter Group,Manufacturing,Cloud Infrastructure,35,12000,420000
+2025-10-16,FinServe,Finance,Cloud Infrastructure,5,5000,25000
+2025-10-16,EcoEnergy,Manufacturing,Cloud Infrastructure,38,12000,456000
+2025-10-16,EcoEnergy,Technology,IoT Sensors,33,5000,165000
+2025-10-17,EcoEnergy,Finance,IoT Sensors,47,500,23500
+2025-10-17,FinServe,Energy,IoT Sensors,15,12000,180000
+2025-10-19,Natter Group,Technology,IoT Sensors,13,3000,39000
+2025-10-19,TechCorp,Finance,Cloud Infrastructure,17,3000,51000
+2025-10-20,TechCorp,Technology,Data Analytics,24,1500,36000
+2025-10-20,FinServe,Manufacturing,Data Analytics,27,12000,324000
+2025-10-21,GlobalLogistics,Energy,Trading Algorithm,47,3000,141000
+2025-10-21,EcoEnergy,Finance,IoT Sensors,1,3000,3000
+2025-10-21,EcoEnergy,Technology,IoT Sensors,6,1500,9000
+2025-10-21,EcoEnergy,Finance,IoT Sensors,13,3000,39000
+2025-10-22,GlobalLogistics,Finance,Data Analytics,42,5000,210000
+2025-10-23,TechCorp,Energy,Cloud Infrastructure,43,3000,129000
+2025-10-25,GlobalLogistics,Finance,Cybersecurity,36,5000,180000
+2025-10-26,GlobalLogistics,Finance,Cloud Infrastructure,14,3000,42000
+2025-10-27,EcoEnergy,Manufacturing,Data Analytics,14,500,7000
+2025-10-27,FinServe,Manufacturing,Trading Algorithm,18,3000,54000
+2025-10-28,FinServe,Manufacturing,Cloud Infrastructure,45,12000,540000
+2025-10-28,Natter Group,Energy,IoT Sensors,30,5000,150000
+2025-10-28,FinServe,Logistics,Trading Algorithm,46,1500,69000
+2025-10-29,FinServe,Energy,Cybersecurity,30,5000,150000
+2025-10-29,EcoEnergy,Technology,Cloud Infrastructure,31,12000,372000
+2025-10-30,TechCorp,Logistics,Trading Algorithm,7,12000,84000
+2025-10-30,GlobalLogistics,Energy,Trading Algorithm,20,500,10000
+2025-10-30,EcoEnergy,Energy,Cloud Infrastructure,13,5000,65000
+2025-10-30,EcoEnergy,Logistics,Trading Algorithm,18,3000,54000
+2025-10-31,TechCorp,Logistics,Data Analytics,49,12000,588000
+2025-10-31,GlobalLogistics,Manufacturing,Trading Algorithm,33,3000,99000
+2025-10-31,EcoEnergy,Finance,Cybersecurity,27,500,13500
+2025-10-31,EcoEnergy,Energy,Cloud Infrastructure,22,3000,66000
+2025-10-31,GlobalLogistics,Technology,Trading Algorithm,19,500,9500
+2025-11-01,GlobalLogistics,Energy,Cloud Infrastructure,9,3000,27000
+2025-11-01,GlobalLogistics,Energy,Cybersecurity,12,5000,60000
+2025-11-02,FinServe,Manufacturing,Trading Algorithm,21,3000,63000
+2025-11-02,Natter Group,Technology,Data Analytics,30,5000,150000
+2025-11-02,EcoEnergy,Manufacturing,Trading Algorithm,45,1500,67500
+2025-11-03,Natter Group,Manufacturing,IoT Sensors,42,1500,63000
+2025-11-03,GlobalLogistics,Manufacturing,Trading Algorithm,1,1500,1500
+2025-11-04,TechCorp,Technology,Trading Algorithm,30,500,15000
+2025-11-04,GlobalLogistics,Energy,Cybersecurity,13,12000,156000
+2025-11-04,FinServe,Logistics,Cybersecurity,16,12000,192000
+2025-11-05,GlobalLogistics,Manufacturing,Trading Algorithm,33,500,16500
+2025-11-06,Natter Group,Energy,Cybersecurity,21,1500,31500
+2025-11-06,Natter Group,Energy,Data Analytics,39,5000,195000
+2025-11-07,FinServe,Energy,Trading Algorithm,38,500,19000
+2025-11-07,TechCorp,Technology,Data Analytics,11,500,5500
+2025-11-07,TechCorp,Manufacturing,IoT Sensors,48,3000,144000
+2025-11-08,GlobalLogistics,Finance,Cloud Infrastructure,36,1500,54000
+2025-11-08,EcoEnergy,Finance,Trading Algorithm,16,1500,24000
+2025-11-08,FinServe,Energy,Trading Algorithm,10,3000,30000
+2025-11-09,FinServe,Logistics,IoT Sensors,44,1500,66000
+2025-11-09,TechCorp,Energy,Cloud Infrastructure,49,1500,73500
+2025-11-10,TechCorp,Finance,Trading Algorithm,29,1500,43500
+2025-11-10,EcoEnergy,Technology,Data Analytics,29,5000,145000
+2025-11-10,GlobalLogistics,Energy,Trading Algorithm,38,3000,114000
+2025-11-11,GlobalLogistics,Logistics,IoT Sensors,24,12000,288000
+2025-11-11,FinServe,Manufacturing,Trading Algorithm,10,3000,30000
+2025-11-11,FinServe,Finance,Data Analytics,8,12000,96000
+2025-11-12,Natter Group,Manufacturing,Cloud Infrastructure,2,1500,3000
+2025-11-12,TechCorp,Manufacturing,Cybersecurity,20,3000,60000
+2025-11-12,Natter Group,Energy,IoT Sensors,36,500,18000
+2025-11-13,TechCorp,Manufacturing,Trading Algorithm,17,3000,51000
+2025-11-13,GlobalLogistics,Finance,Trading Algorithm,35,1500,52500
+2025-11-13,TechCorp,Logistics,Data Analytics,20,5000,100000
+2025-11-13,GlobalLogistics,Energy,Cybersecurity,29,12000,348000
+2025-11-14,TechCorp,Logistics,Data Analytics,28,1500,42000
+2025-11-14,EcoEnergy,Energy,Cloud Infrastructure,2,1500,3000
+2025-11-14,FinServe,Manufacturing,Cybersecurity,4,12000,48000
+2025-11-14,GlobalLogistics,Energy,Cloud Infrastructure,5,12000,60000
+2025-11-15,TechCorp,Technology,Trading Algorithm,10,12000,120000
+2025-11-15,Natter Group,Manufacturing,Cloud Infrastructure,28,5000,140000
+2025-11-16,TechCorp,Finance,Data Analytics,37,12000,444000
+2025-11-16,Natter Group,Energy,Cybersecurity,12,5000,60000
+2025-11-16,EcoEnergy,Logistics,IoT Sensors,45,12000,540000
+2025-11-17,TechCorp,Energy,Data Analytics,30,500,15000
+2025-11-17,GlobalLogistics,Logistics,Trading Algorithm,34,3000,102000
+2025-11-18,Natter Group,Energy,IoT Sensors,9,1500,13500
+2025-11-18,TechCorp,Manufacturing,Cloud Infrastructure,36,500,18000
+2025-11-19,Natter Group,Logistics,Trading Algorithm,18,1500,27000
+2025-11-19,GlobalLogistics,Energy,IoT Sensors,43,12000,516000
+2025-11-19,Natter Group,Energy,IoT Sensors,47,5000,235000
+2025-11-20,GlobalLogistics,Energy,Cloud Infrastructure,12,12000,144000
+2025-11-20,GlobalLogistics,Manufacturing,IoT Sensors,3,3000,9000
+2025-11-21,FinServe,Energy,IoT Sensors,32,1500,48000
+2025-11-21,TechCorp,Finance,Trading Algorithm,40,5000,200000
+2025-11-21,Natter Group,Technology,Cloud Infrastructure,23,3000,69000
+2025-11-22,EcoEnergy,Manufacturing,Cloud Infrastructure,40,500,20000
+2025-11-22,TechCorp,Technology,Cloud Infrastructure,17,3000,51000
+2025-11-22,TechCorp,Manufacturing,IoT Sensors,40,500,20000
+2025-11-22,EcoEnergy,Logistics,Cybersecurity,29,1500,43500
+2025-11-23,GlobalLogistics,Technology,Cybersecurity,48,5000,240000
+2025-11-23,Natter Group,Energy,Data Analytics,28,12000,336000
+2025-11-23,Natter Group,Finance,Data Analytics,43,1500,64500
+2025-11-24,EcoEnergy,Technology,Cloud Infrastructure,13,1500,19500
+2025-11-25,FinServe,Logistics,IoT Sensors,4,12000,48000
+2025-11-26,Natter Group,Manufacturing,IoT Sensors,30,5000,150000
+2025-11-26,Natter Group,Finance,IoT Sensors,11,500,5500
+2025-11-26,TechCorp,Technology,IoT Sensors,32,5000,160000
+2025-11-27,TechCorp,Technology,Cloud Infrastructure,22,12000,264000
+2025-11-27,TechCorp,Energy,Cloud Infrastructure,39,500,19500
+2025-11-27,FinServe,Finance,Data Analytics,1,3000,3000
+2025-11-27,EcoEnergy,Technology,Data Analytics,49,5000,245000
+2025-11-29,FinServe,Manufacturing,Data Analytics,25,12000,300000
+2025-12-01,Natter Group,Technology,Cybersecurity,41,5000,205000
+2025-12-01,EcoEnergy,Finance,Cloud Infrastructure,40,500,20000
+2025-12-01,TechCorp,Energy,Trading Algorithm,6,5000,30000
+2025-12-01,GlobalLogistics,Manufacturing,IoT Sensors,31,1500,46500
+2025-12-02,Natter Group,Finance,Cloud Infrastructure,13,5000,65000
+2025-12-02,TechCorp,Technology,Cybersecurity,10,500,5000
+2025-12-03,TechCorp,Finance,IoT Sensors,35,12000,420000
+2025-12-03,EcoEnergy,Energy,Cloud Infrastructure,2,500,1000
+2025-12-04,TechCorp,Logistics,Trading Algorithm,49,3000,147000
+2025-12-04,GlobalLogistics,Finance,IoT Sensors,49,12000,588000
+2025-12-04,EcoEnergy,Technology,IoT Sensors,32,500,16000
+2025-12-04,Natter Group,Technology,Data Analytics,45,5000,225000
+2025-12-05,Natter Group,Finance,Cybersecurity,38,3000,114000
+2025-12-05,FinServe,Logistics,Trading Algorithm,12,12000,144000
+2025-12-06,EcoEnergy,Logistics,Cloud Infrastructure,1,5000,5000
+2025-12-06,EcoEnergy,Finance,Data Analytics,8,1500,12000
+2025-12-06,Natter Group,Technology,IoT Sensors,45,12000,540000
+2025-12-06,TechCorp,Technology,Cybersecurity,28,12000,336000
+2025-12-06,Natter Group,Technology,IoT Sensors,29,3000,87000
+2025-12-07,Natter Group,Manufacturing,IoT Sensors,28,1500,42000
+2025-12-07,TechCorp,Energy,IoT Sensors,37,5000,185000
+2025-12-07,EcoEnergy,Finance,Trading Algorithm,18,3000,54000
+2025-12-08,Natter Group,Manufacturing,Cloud Infrastructure,28,5000,140000
+2025-12-08,EcoEnergy,Logistics,Data Analytics,11,3000,33000
+2025-12-08,TechCorp,Energy,Data Analytics,45,500,22500
+2025-12-08,GlobalLogistics,Energy,Trading Algorithm,29,1500,43500
+2025-12-08,FinServe,Manufacturing,Cloud Infrastructure,38,12000,456000
+2025-12-08,FinServe,Energy,Cybersecurity,38,5000,190000
+2025-12-09,TechCorp,Finance,IoT Sensors,35,3000,105000
+2025-12-10,GlobalLogistics,Manufacturing,Data Analytics,40,5000,200000
+2025-12-10,Natter Group,Energy,Cybersecurity,48,5000,240000
+2025-12-11,FinServe,Logistics,Cloud Infrastructure,26,1500,39000
+2025-12-11,TechCorp,Manufacturing,IoT Sensors,43,1500,64500
+2025-12-12,Natter Group,Finance,Data Analytics,11,3000,33000
+2025-12-12,Natter Group,Manufacturing,Trading Algorithm,36,3000,108000
+2025-12-12,EcoEnergy,Logistics,Cloud Infrastructure,44,5000,220000
+2025-12-12,EcoEnergy,Logistics,Trading Algorithm,21,3000,63000
+2025-12-12,TechCorp,Logistics,Cybersecurity,16,3000,48000
+2025-12-12,EcoEnergy,Manufacturing,Data Analytics,13,5000,65000
+2025-12-12,GlobalLogistics,Manufacturing,Data Analytics,8,3000,24000
+2025-12-13,TechCorp,Energy,Data Analytics,19,12000,228000
+2025-12-14,FinServe,Finance,Data Analytics,46,12000,552000
+2025-12-14,Natter Group,Energy,Trading Algorithm,24,5000,120000
+2025-12-14,Natter Group,Logistics,IoT Sensors,28,1500,42000
+2025-12-14,Natter Group,Manufacturing,Trading Algorithm,39,500,19500
+2025-12-15,FinServe,Technology,Cloud Infrastructure,46,5000,230000
+2025-12-15,TechCorp,Finance,Cloud Infrastructure,21,1500,31500
+2025-12-15,EcoEnergy,Technology,Data Analytics,48,3000,144000
+2025-12-15,GlobalLogistics,Energy,Data Analytics,13,1500,19500
+2025-12-15,GlobalLogistics,Finance,Cloud Infrastructure,20,3000,60000
+2025-12-16,Natter Group,Manufacturing,IoT Sensors,17,500,8500
+2025-12-16,EcoEnergy,Finance,IoT Sensors,37,12000,444000
+2025-12-16,GlobalLogistics,Finance,Data Analytics,12,5000,60000
+2025-12-16,TechCorp,Manufacturing,Cybersecurity,19,5000,95000
+2025-12-17,EcoEnergy,Manufacturing,Trading Algorithm,9,12000,108000
+2025-12-17,Natter Group,Technology,Cybersecurity,1,5000,5000
+2025-12-18,Natter Group,Technology,Trading Algorithm,40,500,20000
+2025-12-18,TechCorp,Manufacturing,Data Analytics,25,3000,75000
+2025-12-18,EcoEnergy,Technology,IoT Sensors,22,1500,33000
+2025-12-20,TechCorp,Logistics,Trading Algorithm,8,1500,12000
+2025-12-21,EcoEnergy,Manufacturing,Trading Algorithm,43,5000,215000
+2025-12-21,TechCorp,Manufacturing,IoT Sensors,32,12000,384000
+2025-12-21,GlobalLogistics,Technology,Cloud Infrastructure,13,5000,65000
+2025-12-21,GlobalLogistics,Technology,IoT Sensors,27,3000,81000
+2025-12-22,GlobalLogistics,Logistics,Trading Algorithm,45,12000,540000
+2025-12-23,EcoEnergy,Logistics,IoT Sensors,32,500,16000
+2025-12-23,FinServe,Finance,IoT Sensors,8,5000,40000
+2025-12-23,GlobalLogistics,Manufacturing,Cloud Infrastructure,1,500,500
+2025-12-24,TechCorp,Finance,IoT Sensors,44,12000,528000
+2025-12-24,Natter Group,Logistics,Data Analytics,31,5000,155000
+2025-12-25,Natter Group,Technology,Data Analytics,33,1500,49500
+2025-12-25,FinServe,Finance,Data Analytics,4,5000,20000
+2025-12-26,Natter Group,Finance,Trading Algorithm,2,5000,10000
+2025-12-26,FinServe,Finance,Trading Algorithm,42,1500,63000
+2025-12-26,FinServe,Finance,IoT Sensors,46,12000,552000
+2025-12-26,GlobalLogistics,Technology,Cybersecurity,38,5000,190000
+2025-12-26,EcoEnergy,Logistics,Cloud Infrastructure,15,3000,45000
+2025-12-26,FinServe,Finance,Cloud Infrastructure,49,1500,73500
+2025-12-27,TechCorp,Technology,Data Analytics,20,5000,100000
+2025-12-27,EcoEnergy,Manufacturing,Data Analytics,25,5000,125000
+2025-12-29,FinServe,Finance,IoT Sensors,33,1500,49500
+2025-12-30,TechCorp,Finance,IoT Sensors,38,5000,190000
+2025-12-30,FinServe,Manufacturing,Data Analytics,34,12000,408000
+2025-12-31,TechCorp,Energy,Trading Algorithm,41,1500,61500
+2025-12-31,TechCorp,Logistics,IoT Sensors,4,1500,6000
+2025-12-31,FinServe,Energy,Cloud Infrastructure,20,12000,240000
+2025-12-31,EcoEnergy,Manufacturing,Cybersecurity,15,12000,180000
+2025-12-31,TechCorp,Finance,Cloud Infrastructure,42,1500,63000
+2025-12-31,Natter Group,Logistics,Cybersecurity,40,3000,120000

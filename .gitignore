@@ -1,0 +1,17 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Python Cache (File sampah hasil kompilasi Python)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment Variables (Untuk nyimpen password/API Key nanti)
+.env
+.env.local
+
+# OS Generated Files (File sampah bawaan Windows/Mac)
+.DS_Store
+Thumbs.db
